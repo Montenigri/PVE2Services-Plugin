@@ -23,7 +23,7 @@ jobs:
           # Pinned core package. Default points at the core release tag that
           # matches this plugin release; override with PVE2_CORE_SPEC (repo
           # variable) to use a wheel URL, GitHub Packages or a commit SHA.
-          PVE2_CORE_SPEC: ${{ vars.PVE2_CORE_SPEC || 'pve2 @ git+https://github.com/Montenigri/pve2service-core.git@v0.1.0' }}
+          PVE2_CORE_SPEC: ${{ vars.PVE2_CORE_SPEC || 'pve2 @ git+https://github.com/Montenigri/pve2service-core.git@v0.1.1' }}
         run: pip install "$PVE2_CORE_SPEC"
 
       - name: Run ruff
@@ -51,7 +51,7 @@ jobs:
 
       - name: Install the core library
         env:
-          PVE2_CORE_SPEC: ${{ vars.PVE2_CORE_SPEC || 'pve2 @ git+https://github.com/Montenigri/pve2service-core.git@v0.1.0' }}
+          PVE2_CORE_SPEC: ${{ vars.PVE2_CORE_SPEC || 'pve2 @ git+https://github.com/Montenigri/pve2service-core.git@v0.1.1' }}
         run: pip install "$PVE2_CORE_SPEC"
 
       - name: Verify every manifest

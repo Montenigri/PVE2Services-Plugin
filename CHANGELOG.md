@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- `requirements.txt` now only pins dev tooling (`ruff`); runtime dependencies
+  come from the `pve2` core package. CI, release workflow and docs pin core
+  `v0.1.1`, which fixes admin passwords longer than 72 bytes with bcrypt 5.
+
 ## [0.1.0] - 2026-10-04
 
 ### Added

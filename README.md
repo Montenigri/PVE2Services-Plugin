@@ -47,9 +47,9 @@ pip install -r requirements.txt
 pip install pytest
 
 # Either install the pinned core (the tag matching this plugin release):
-pip install "pve2 @ git+https://github.com/Montenigri/pve2service-core.git@v0.1.0"
+pip install "pve2 @ git+https://github.com/Montenigri/pve2service-core.git@v0.1.1"
 # ...or install the wheel attached to the core GitHub release:
-pip install /path/to/pve2-0.1.0-py3-none-any.whl
+pip install /path/to/pve2-0.1.1-py3-none-any.whl
 # ...or point at a local core checkout (parent of the PVE2Services/ package dir):
 export PYTHONPATH=/path/to/PVE2Services-Core
 

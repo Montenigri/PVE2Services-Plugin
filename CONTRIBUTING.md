@@ -27,7 +27,7 @@ pip install pytest
 
 # Install the pinned core (the tag matching this plugin release), or use a
 # local core checkout:
-pip install "pve2 @ git+https://github.com/Montenigri/pve2service-core.git@v0.1.0"
+pip install "pve2 @ git+https://github.com/Montenigri/pve2service-core.git@v0.1.1"
 # export PYTHONPATH=/path/to/PVE2Services-Core
 
 ruff check .
